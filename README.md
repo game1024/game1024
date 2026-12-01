@@ -26,7 +26,7 @@
 
 --- 
 ## 商务微信
-承接业务：技术咨询、项目开发（毕业设计、小程序、Web平台），和商务无关勿扰
+承接业务：技术咨询、项目开发（毕业设计、小程序、Web平台），商务无关勿扰
 <p align="center">
 <img width="400" alt="img_v3_0217h_d033ed5d-5082-41c7-8436-85d4d12b2aeg" src="https://github.com/user-attachments/assets/55fe70d7-e82b-4b5d-bc8d-10a3c68e5c6b" />
 </p>
