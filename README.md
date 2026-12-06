@@ -25,8 +25,8 @@
 
 
 --- 
-## 商务微信
-技术咨询、项目开发（毕业设计、小程序、Web平台）
-<p align="center">
-<img width="400" alt="img_v3_0217h_d033ed5d-5082-41c7-8436-85d4d12b2aeg" src="https://github.com/user-attachments/assets/55fe70d7-e82b-4b5d-bc8d-10a3c68e5c6b" />
-</p>
+
+## 社交媒体
+B站主页：https://space.bilibili.com/426988409?spm_id_from=333.1007.0.0
+
+商务微信：**game1024bd**
