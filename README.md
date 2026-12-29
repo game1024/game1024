@@ -3,9 +3,7 @@
 
 <img src="https://api.visitorbadge.io/api/visitors?path=game1024.profile&countColor=%234ecdc4">
 
-
-<p align="center">练得身形似鹤形，千株松下两函经</p>
-<p align="center">我来问道无馀说，云在青天水在瓶</p>
+你好，我叫Game1024，一名独立开发者，喜欢不断创造对用户有价值的产品
 
 
 
