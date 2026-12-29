@@ -3,7 +3,7 @@
 
 <img src="https://api.visitorbadge.io/api/visitors?path=game1024.profile&countColor=%234ecdc4">
 
-你好，我叫Game1024，一名独立开发者，喜欢不断创造对用户有价值的产品
+你好，我叫Game1024，一名独立开发者，喜欢不断创造有趣的产品，来聊聊？
 
 
 
